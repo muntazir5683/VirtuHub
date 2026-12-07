@@ -1,0 +1,48 @@
+# --- Backend (Maven / Spring Boot) ---
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/.apt_generated/
+backend/.classpath
+backend/.factorypath
+backend/.project
+backend/.settings/
+backend/.springBeans
+backend/.sts4-cache/
+backend/*.iml
+backend/*.iws
+backend/*.ipr
+
+# Accidental npm artifacts in backend
+backend/node_modules/
+backend/package.json
+backend/package-lock.json
+
+# --- Frontend (Vite / React) ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.local
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.sw?
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Local E2E artifacts
+reports/
+scripts/__pycache__/
+
