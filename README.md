@@ -6,15 +6,29 @@ Project workspace for **Project Managers** and **Developers**.
 
 ## Features
 
-1. **PM-only developer accounts** — Developers cannot self-register; only the PM creates/manages them.
-2. **Developer status & leave** — Active / Inactive / On Leave; developers apply for leave; PM approves/rejects (approval → On Leave).
-3. **Projects, tasks & deadlines** — PM creates projects/tasks, assigns developers, sets deadlines.
-4. **Daily progress** — Developers log today’s work; PM views today’s work and overall progress.
-5. **Flagging** — PM flags delayed / stuck / issue-prone tasks or developers with a reason (visible to both).
-6. **Notifications** — Deadline and flag alerts only.
-7. **Team chat** — Per-project chat room for PM and developers.
-8. **Report chatbot** — Daily / Weekly / Monthly progress reports from the database.
-9. **PM Leave Query Bot** — While PM is On Leave, developers submit queries; PM handles them in a separate Leave queries inbox when back.
+### 1. Authentication, Onboarding & Role Access
+* **PM-only developer accounts:** Developers cannot self-register; only the Project Manager (PM) creates and manages developer accounts.
+* **Automated credentials delivery & OTP reset:** Newly onboarded developers receive login credentials via email, and forgot-password flows use OTP verification.
+* **Role-based workspace & visibility:** Separate PM and Developer workflows with role-based permissions and specialization tags (e.g., Backend, Frontend, SQA, Integration).
+
+### 2. Attendance, Break Tracking & Date-Accurate Leave Status
+* **Check-in, break & check-out flow:** Developers can check in, start/end breaks during working hours, check out, and review their attendance history with persistent state across reloads.
+* **Date-accurate "On Leave" logic:** Developers apply for leave and PMs approve/reject requests; "On Leave" status and check-in restrictions apply strictly to dates covered by an approved leave rather than past or future dates.
+
+### 3. Projects, Tasks, Deadlines & Team Management
+* **Project lifecycle & filtering:** PMs create and manage projects with status tracking (`In Progress` / `Completed`) and filter views.
+* **Task assignment & deadlines:** Assign tasks to team members with clear deadlines and track overdue or active items.
+* **Team assignment & role badges:** Add or remove developers on project teams with specialization/role badges reflected in the UI and database.
+
+### 4. Progress Tracking, Flagging & Alerts
+* **Daily work logs:** Developers submit daily progress updates on what they worked on, while PMs monitor daily and overall team progress.
+* **Task & developer flagging:** PMs can flag delayed, stuck, or issue-prone tasks or developers with an explicit reason visible to both PM and developer.
+* **Focused notifications:** Real-time alerts centered on deadlines and flags so critical updates do not get buried.
+
+### 5. Collaboration, Reporting & Leave Query Bot
+* **Per-project team chat:** Dedicated project chat rooms for PMs and assigned developers to coordinate without losing context.
+* **Report chatbot:** Interactive reporting assistant generating daily, weekly, and monthly progress summaries from database records.
+* **PM Leave Query Bot:** When the PM is on leave, developers can log queries through the leave query bot, and the PM can review and resolve them in a dedicated inbox upon return.
 
 ## Repository layout
 
